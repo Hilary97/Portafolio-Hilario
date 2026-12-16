@@ -33,7 +33,7 @@ export function Socials({ className = "" }) {
           target={href.startsWith("http") ? "_blank" : undefined}
           rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
           aria-label={label}
-          className="text-2xl text-dusk transition hover:-translate-y-0.5 hover:text-lilac"
+          className="text-2xl text-body transition hover:-translate-y-0.5 hover:text-cyan"
         >
           <Icon />
         </a>

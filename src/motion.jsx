@@ -121,8 +121,8 @@ export function TiltCard({ children, className = "", max = 10, glare = false }) 
 /* Etiqueta de sección en monoespaciada, estilo ruta de terminal */
 export function Eyebrow({ children }) {
   return (
-    <p className="font-mono text-sm tracking-widest text-lilac">
-      <span className="text-ember">~/</span>
+    <p className="font-mono text-sm tracking-widest text-body">
+      <span className="text-green">~/</span>
       {children}
     </p>
   );

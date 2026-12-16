@@ -23,14 +23,6 @@
   --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  /* Legacy token names kept as aliases until every component migrates */
-  --color-abyss: #001419;
-  --color-edge: #073541;
-  --color-mist: #fdf6e3;
-  --color-dusk: #9eacad;
-  --color-lilac: #2aa198;
-  --color-iris: #268bd2;
-  --color-ember: #2aa198;
 }
 
 html {

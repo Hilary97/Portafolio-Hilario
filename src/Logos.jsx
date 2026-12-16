@@ -68,27 +68,27 @@ const grupos = [
 
 export function Logos() {
   return (
-    <section id="stack" className="border-t border-edge/60 py-24">
+    <section id="stack" className="border-t border-line py-20">
       <Reveal>
         <Eyebrow>stack</Eyebrow>
-        <h2 className="mt-3 font-display text-3xl font-bold sm:text-4xl">
+        <h2 className="mt-2 font-display text-3xl font-bold tracking-tight sm:text-4xl">
           Con qué trabajo
         </h2>
-        <p className="mt-3 max-w-2xl text-dusk">
+        <p className="mt-3 max-w-2xl text-body">
           Agrupado por lo que aporto al equipo.
         </p>
       </Reveal>
 
-      <Stagger className="mt-10 grid gap-5 lg:grid-cols-2" step={0.1}>
+      <Stagger className="mt-10 grid gap-3.5 lg:grid-cols-2" step={0.1}>
         {grupos.map((g) => (
           <Item key={g.titulo}>
-            <div className="h-full rounded-2xl border border-edge bg-panel/70 p-6">
-              <h3 className="font-mono text-sm text-lilac">{g.titulo}</h3>
+            <div className="h-full rounded-xl border border-line bg-base p-5">
+              <h3 className="font-mono text-[13px] text-green">{g.titulo}</h3>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {g.items.map((t) => (
                   <li
                     key={t.name}
-                    className="flex items-center gap-2 rounded-full border border-edge bg-abyss/60 py-1.5 pr-3.5 pl-2 text-sm text-mist"
+                    className="flex items-center gap-2 rounded-md border border-line bg-panel py-1.5 pr-3 pl-2 font-mono text-[13px] text-paper"
                   >
                     <img
                       src={t.src}

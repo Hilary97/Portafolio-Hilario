@@ -10,7 +10,7 @@ import { Reveal, Eyebrow } from "./motion.jsx";
 
 function Sobre() {
   return (
-    <section id="sobre-mi" className="border-t border-edge/60 py-24">
+    <section id="sobre-mi" className="border-t border-line py-24">
       <div className="grid gap-10 lg:grid-cols-[1fr_1.5fr]">
         <Reveal>
           <Eyebrow>sobre-mi</Eyebrow>
@@ -19,41 +19,41 @@ function Sobre() {
           </h2>
         </Reveal>
 
-        <div className="flex flex-col gap-6 text-lg leading-relaxed text-dusk">
+        <div className="flex flex-col gap-6 text-lg leading-relaxed text-body">
           <Reveal delay={0.05}>
             <p>
               Desarrollo software para negocios reales. Creé una landing de
               invitaciones digitales para bodas, quinceañeras, cumpleaños y
               eventos corporativos, con contacto directo por{" "}
-              <b className="font-semibold text-ember">WhatsApp y correo</b>
+              <b className="font-semibold text-cyan">WhatsApp y correo</b>
               .
             </p>
           </Reveal>
           <Reveal delay={0.1}>
-            <p className="rounded-2xl border border-edge bg-panel/60 p-6">
+            <p className="rounded-2xl border border-line bg-base p-6">
               Llevé un negocio de solo pagos en efectivo presencial a vender
               online: integré{" "}
-              <b className="font-semibold text-ember">PayPal y Mercado Pago</b>{" "}
+              <b className="font-semibold text-cyan">PayPal y Mercado Pago</b>{" "}
               en Neo, una landing construida en días aplicando{" "}
-              <b className="font-semibold text-ember">agentes de IA</b> en el
+              <b className="font-semibold text-cyan">agentes de IA</b> en el
               flujo de desarrollo.
             </p>
           </Reveal>
           <Reveal delay={0.15}>
             <p>
               Soy{" "}
-              <b className="font-semibold text-ember">
+              <b className="font-semibold text-cyan">
                 Ingeniero en Sistemas Computacionales
               </b>
               , especializado en Desarrollo Web Moderno y Arquitectura de
               Software. Mi stack incluye{" "}
-              <b className="font-semibold text-mist">
+              <b className="font-semibold text-paper">
                 React.js, JavaScript, TypeScript, Node.js, MySQL, Supabase,
                 Git/GitHub
               </b>
               . Desarrollo aplicaciones completas Frontend + Backend con UX/UI y
               código limpio, y apps nativas de iOS con{" "}
-              <b className="font-semibold text-mist">
+              <b className="font-semibold text-paper">
                 Swift, SwiftUI y SwiftData
               </b>
               : un pipeline de clientes para proveedores de eventos, un
@@ -61,7 +61,7 @@ function Sobre() {
               versión para Apple Watch, potenciando mi flujo con Claude y
               ChatGPT, coordinados mediante el harness de Gentle AI.
               Certificaciones en{" "}
-              <b className="font-semibold text-mist">
+              <b className="font-semibold text-paper">
                 Full Stack, JavaScript e inglés A2
               </b>{" "}
               (ver sección de certificados).
