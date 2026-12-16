@@ -3,69 +3,33 @@ import { Reveal, Stagger, Item, Eyebrow } from "./motion.jsx";
 
 const proyectos = [
   {
-    size: "big",
-    tag: "★ destacado · punto de venta",
+    featured: true,
+    tag: "★ destacado",
     titulo: "Punto de venta para pizzería",
     img: "/shots/pizzeria.jpg",
+    alt: "Captura del punto de venta de pizzería: pantalla de ingreso al sistema",
     desc: "POS web en uso en una pizzería local: catálogo, ventas en efectivo con cálculo de cambio, devoluciones y corte de caja, sincronizado entre tablets y celulares con Supabase.",
     stack: ["React", "TypeScript", "Supabase", "Tailwind", "Vitest"],
     url: "https://github.com/Hilary97/punto-venta-pizzeria",
   },
   {
-    size: "mid",
-    tag: "landing · eventos",
-    titulo: "Invitaciones digitales",
-    img: "/shots/invitaciones.jpg",
-    desc: "Bodas, XV años y eventos, con contacto por WhatsApp y correo.",
-    url: "https://github.com/Hilary97/invitaciones-web",
-  },
-  {
-    size: "mid",
-    tag: "crud",
-    titulo: "Biblioteca CRUD",
-    img: "/shots/crud.jpg",
-    desc: "Gestión de libros con operaciones CRUD completas.",
-    url: "https://github.com/Hilary97/Proyecto_CRUD.git",
-  },
-  {
-    size: "wide",
-    tag: "landing · pagos online",
-    titulo: "Neo — de solo efectivo a vender online",
-    img: "/shots/neo.jpg",
-    desc: "Landing de Hot Sale con PayPal y Mercado Pago integrados. Construida en días con agentes de IA en el flujo de desarrollo.",
-    stack: ["React", "PayPal", "Mercado Pago", "IA"],
-    url: "https://github.com/Hilary97/neo",
-  },
-  {
-    tag: "plataforma",
-    titulo: "Rural Net",
-    img: "/shots/rural.jpg",
-    desc: "Conectividad para zonas rurales.",
-    url: "https://github.com/Hilary97/Codigo-de-Plataforma-RuralNet.git",
-  },
-  {
-    tag: "api",
-    titulo: "GeoWeather",
-    img: "/shots/clima.jpg",
-    desc: "Clima con búsqueda por ubicación.",
-    url: "https://github.com/Hilary97/App-del-clima..git",
-  },
-  {
-    size: "wideLg",
     tag: "ios · swiftui",
-    titulo: "ChambaFlow — pipeline de clientes para eventos",
+    titulo: "ChambaFlow",
     desc: "App iOS nativa para DJs y proveedores de eventos: embudo de leads, recordatorios locales y persistencia con SwiftData, con UI Liquid Glass de iOS 26.",
     stack: ["SwiftUI", "SwiftData", "Swift 6", "iOS 26"],
     url: "https://github.com/Hilary97/Chambaflow.git",
   },
   {
-    tag: "bootcamp",
-    titulo: "Landing Page",
-    desc: "Proyecto final Full Stack.",
-    url: "https://github.com/Hilary97/Proyecto_Bootcamp.git",
+    tag: "ios · watchos",
+    titulo: "Cambio — calculadora de cambio",
+    img: "/shots/cambio.jpg",
+    contain: true,
+    alt: "Captura de la app Cambio en iPhone con el desglose de billetes y monedas",
+    desc: "Calculadora de cambio para el mostrador en pesos: total y efectivo recibido, desglose exacto de billetes y monedas, división de cuenta y teclas de operación. También corre en Apple Watch.",
+    stack: ["SwiftUI", "Swift", "watchOS", "Swift Testing"],
+    url: "https://github.com/Hilary97/cambio.git",
   },
   {
-    size: "mid",
     tag: "ios · swiftui",
     titulo: "Precisión — entrenador de tipeo",
     desc: "App iPhone de mecanografía en español rioplatense: drills estrictos, modo arcade y test de tiempo, con perfil de errores por tecla y suite de tests del core.",
@@ -73,38 +37,87 @@ const proyectos = [
     url: "https://github.com/Hilary97/precision.git",
   },
   {
-    size: "mid",
-    tag: "ios · watchos · swiftui",
-    titulo: "Cambio — calculadora de cambio",
-    img: "/shots/cambio.jpg",
-    phone: true,
-    desc: "Calculadora de cambio para el mostrador en pesos: total y efectivo recibido, desglose exacto de billetes y monedas, división de cuenta y teclas de operación. También corre en Apple Watch.",
-    stack: ["SwiftUI", "Swift", "watchOS", "Swift Testing"],
-    url: "https://github.com/Hilary97/cambio.git",
+    tag: "web · pagos",
+    titulo: "Neo — de solo efectivo a vender online",
+    img: "/shots/neo.jpg",
+    alt: "Captura de la landing de Neo para Hot Sale",
+    desc: "Landing de Hot Sale con PayPal y Mercado Pago integrados. Construida en días con agentes de IA en el flujo de desarrollo.",
+    stack: ["React", "PayPal", "Mercado Pago", "IA"],
+    url: "https://github.com/Hilary97/neo",
+  },
+  {
+    tag: "web · landing",
+    titulo: "Invitaciones digitales",
+    img: "/shots/invitaciones.jpg",
+    alt: "Captura de la landing de invitaciones digitales",
+    desc: "Bodas, XV años y eventos, con contacto por WhatsApp y correo.",
+    stack: ["React", "Tailwind"],
+    url: "https://github.com/Hilary97/invitaciones-web",
+  },
+  {
+    tag: "web · plataforma",
+    titulo: "Rural Net",
+    img: "/shots/rural.jpg",
+    alt: "Captura de la plataforma Rural Net",
+    desc: "Conectividad para zonas rurales.",
+    url: "https://github.com/Hilary97/Codigo-de-Plataforma-RuralNet.git",
+  },
+  {
+    tag: "web · api",
+    titulo: "GeoWeather",
+    img: "/shots/clima.jpg",
+    alt: "Captura de la app de clima GeoWeather",
+    desc: "Clima con búsqueda por ubicación.",
+    url: "https://github.com/Hilary97/App-del-clima..git",
+  },
+  {
+    tag: "web · crud",
+    titulo: "Biblioteca CRUD",
+    img: "/shots/crud.jpg",
+    alt: "Captura de la biblioteca CRUD con el listado de libros",
+    desc: "Gestión de libros con operaciones CRUD completas.",
+    url: "https://github.com/Hilary97/Proyecto_CRUD.git",
+  },
+  {
+    tag: "web · bootcamp",
+    titulo: "Landing Page",
+    img: "/IMGLandingPage.png",
+    alt: "Captura de la landing page del proyecto final Full Stack",
+    desc: "Proyecto final Full Stack.",
+    url: "https://github.com/Hilary97/Proyecto_Bootcamp.git",
   },
 ];
 
-const tamaños = {
-  big: {
-    span: "sm:col-span-2 lg:col-span-4 lg:row-span-2",
-    bg: "bg-panel bg-[radial-gradient(circle_at_85%_15%,rgb(255_180_84/0.18),transparent_45%),radial-gradient(circle_at_10%_90%,rgb(124_92_246/0.3),transparent_50%)]",
-  },
-  wide: {
-    span: "sm:col-span-2 lg:col-span-4",
-    bg: "bg-panel bg-[radial-gradient(circle_at_90%_15%,rgb(124_92_246/0.22),transparent_55%)]",
-  },
-  wideLg: {
-    span: "lg:col-span-4",
-    bg: "bg-panel bg-[radial-gradient(circle_at_88%_18%,rgb(255_180_84/0.16),transparent_52%)]",
-  },
-  mid: { span: "lg:col-span-2", bg: "bg-panel/75" },
-  sm: { span: "lg:col-span-2", bg: "bg-panel/75" },
-};
+function Thumb({ p }) {
+  if (!p.img) {
+    return (
+      <span
+        aria-hidden="true"
+        className="flex aspect-[16/10] w-full max-w-[340px] flex-col items-center justify-center gap-1 rounded-lg border border-dashed border-line2 bg-void font-mono text-[11px] text-body"
+      >
+        <b className="font-normal text-yellow">{p.tag.split(" · ")[0]}</b>
+        sin captura
+      </span>
+    );
+  }
+  return (
+    <img
+      src={p.img}
+      alt={p.alt}
+      loading="lazy"
+      className={`block aspect-[16/10] w-full max-w-[340px] rounded-lg border border-line2 lg:max-w-none ${
+        p.contain
+          ? "bg-panel object-contain"
+          : "object-cover object-top"
+      }`}
+    />
+  );
+}
 
 export function Proyectos() {
   return (
-    <section id="proyectos" className="border-t border-edge/60 py-24">
-      <Reveal className="mb-8 flex flex-wrap items-end justify-between gap-6">
+    <section id="proyectos" className="border-t border-line py-20">
+      <Reveal className="mb-7 flex flex-wrap items-end justify-between gap-5">
         <div>
           <Eyebrow>proyectos</Eyebrow>
           <h2 className="mt-2 font-display text-3xl font-bold tracking-tight sm:text-4xl">
@@ -115,75 +128,60 @@ export function Proyectos() {
           href="https://github.com/Hilary97"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-[46px] items-center gap-2 rounded-full border border-edge px-6 font-semibold text-mist transition hover:-translate-y-0.5 hover:border-lilac"
+          className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-line2 px-5 font-mono text-sm text-body transition hover:border-cyan hover:text-cyan"
         >
           <FaGithub aria-hidden="true" /> Todo en GitHub ↗
         </a>
       </Reveal>
 
-      <Stagger className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6" step={0.08}>
+      <Stagger className="overflow-hidden rounded-xl border border-line bg-base" step={0.04}>
         {proyectos.map((p) => {
-          const size = p.size ?? "sm";
-          const t = tamaños[size];
-          const big = size === "big";
+          const featured = Boolean(p.featured);
           return (
-            <Item key={p.titulo} className={`${t.span} min-w-0`}>
+            <Item key={p.titulo} className="border-t border-line first:border-t-0">
               <a
                 href={p.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`group flex h-full min-w-0 flex-col gap-2.5 overflow-hidden rounded-3xl border border-edge p-6 transition hover:-translate-y-1 hover:border-lilac ${t.bg}`}
+                className={`group grid gap-4 px-5 py-4 transition hover:bg-panel lg:items-start ${
+                  featured
+                    ? "bg-panel lg:grid-cols-[320px_1fr_170px_84px]"
+                    : "lg:grid-cols-[168px_1fr_180px_84px]"
+                }`}
               >
-                {p.img &&
-                  (p.phone ? (
-                    <div className="-m-6 mb-0 flex justify-center overflow-hidden rounded-t-3xl border-b border-edge/70 bg-[radial-gradient(circle_at_50%_0%,rgb(124_92_246/0.28),transparent_65%)] py-5">
-                      <img
-                        src={p.img}
-                        alt={`Captura de ${p.titulo}`}
-                        loading="lazy"
-                        className="h-64 w-auto max-w-full rounded-2xl border border-edge/70 object-contain shadow-[0_18px_40px_-18px_rgb(0_0_0/0.9)]"
-                      />
-                    </div>
-                  ) : (
-                    <div className="-m-6 mb-0 overflow-hidden rounded-t-3xl border-b border-edge/70">
-                      <img
-                        src={p.img}
-                        alt={`Captura de ${p.titulo}`}
-                        loading="lazy"
-                        className="aspect-[16/10] w-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
-                      />
-                    </div>
-                  ))}
-                <span className="font-mono text-xs text-ember">{p.tag}</span>
-                <h3
-                  className={`font-display font-bold ${
-                    big ? "text-3xl leading-tight sm:text-4xl" : "text-xl"
+                <Thumb p={p} />
+
+                <span className="block min-w-0">
+                  <span
+                    className={`block font-mono text-xs ${
+                      featured ? "text-orange" : "text-yellow"
+                    }`}
+                  >
+                    {p.tag}
+                  </span>
+                  <p
+                    className={`mt-1 mb-1 font-mono leading-snug text-paper ${
+                      featured ? "text-xl" : "text-base"
+                    }`}
+                  >
+                    {p.titulo}
+                  </p>
+                  <p className="m-0 max-w-[52ch] text-sm text-body">
+                    {p.desc}
+                  </p>
+                </span>
+
+                <i className="font-mono text-xs leading-6 text-body not-italic">
+                  {p.stack ? p.stack.join(" · ") : "—"}
+                </i>
+
+                <span
+                  className={`font-mono text-[13px] lg:text-right ${
+                    featured ? "text-cyan" : "text-blue"
                   }`}
                 >
-                  {p.titulo}
-                </h3>
-                <p
-                  className={`text-dusk ${big ? "max-w-[44ch] text-[17px]" : "text-sm"}`}
-                >
-                  {p.desc}
-                </p>
-                {p.stack && (
-                  <ul className="flex flex-wrap gap-1.5" aria-label="Stack">
-                    {p.stack.map((s) => (
-                      <li
-                        key={s}
-                        className="rounded-full border border-edge px-2.5 py-0.5 font-mono text-xs"
-                      >
-                        {s}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                {size !== "sm" && (
-                  <span className="mt-auto pt-2 font-mono text-[13px] text-lilac">
-                    ver código →
-                  </span>
-                )}
+                  ver código →
+                </span>
               </a>
             </Item>
           );
