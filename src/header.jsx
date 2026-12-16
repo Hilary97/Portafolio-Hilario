@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion, AnimatePresence, useScroll, useSpring } from "motion/react";
 import { FaBars, FaTimes } from "react-icons/fa";
 import titulo from "/TituloUTEL.png";
-import CV from "/Cv_Hilario_Portafolio.png";
+import CV from "/CV_Hilario_Nava.pdf";
 
 const links = [
   { label: "proyectos", href: "#proyectos" },
@@ -13,7 +13,7 @@ const links = [
 
 const docs = [
   { label: "Título", href: titulo },
-  { label: "Descargar CV", href: CV, primary: true },
+  { label: "Descargar CV", href: CV, primary: true, download: "CV Hilario Nava.pdf" },
 ];
 
 export function Header() {
@@ -44,6 +44,7 @@ export function Header() {
               href={d.href}
               target="_blank"
               rel="noopener noreferrer"
+              download={d.download}
               className={
                 d.primary
                   ? "rounded-lg bg-cyan px-4 py-1.5 text-sm font-semibold text-void transition hover:bg-cyan/85"
@@ -83,6 +84,7 @@ export function Header() {
                   rel={
                     l.href.startsWith("#") ? undefined : "noopener noreferrer"
                   }
+                  download={l.download}
                   onClick={() => setOpen(false)}
                   className="rounded-lg px-3 py-2 font-mono text-sm text-body transition hover:bg-panel hover:text-cyan"
                 >

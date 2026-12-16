@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import CV from "/Cv_Hilario_Portafolio.png";
+import CV from "/CV_Hilario_Nava.pdf";
 import foto from "/MiFoto.png";
 import { Terminal } from "./Terminal.jsx";
 
@@ -81,6 +81,7 @@ export function Hero() {
               href={CV}
               target="_blank"
               rel="noopener noreferrer"
+              download="CV Hilario Nava.pdf"
               className={`${btn} border-line2 text-paper hover:border-cyan hover:text-cyan`}
             >
               CV ↓
