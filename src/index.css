@@ -3,7 +3,7 @@
 /* Solaris Osaka palette — sourced from craftzdog/solarized-osaka.nvim */
 @theme {
   --color-void: #001419;
-  --color-base: #00202b;
+  --color-shell: #00202b;
   --color-panel: #002b36;
   --color-line: #073541;
   --color-line2: #0e4a58;

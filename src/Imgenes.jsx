@@ -82,7 +82,7 @@ export function Imagen() {
       >
         {certificados.map((c) => (
           <Item key={c.src}>
-            <figure className="m-0 flex h-full flex-col overflow-hidden rounded-xl border border-line bg-base transition hover:border-cyan">
+            <figure className="m-0 flex h-full flex-col overflow-hidden rounded-xl border border-line bg-shell transition hover:border-cyan">
               <img
                 src={c.src}
                 alt={c.alt}

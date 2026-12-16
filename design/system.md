@@ -8,7 +8,7 @@ Palette: Solarized Osaka (source `src/index.css`).
 | Token | Value | Usage |
 |---|---|---|
 | `--color-void` | `#001419` | Page background, code placeholders |
-| `--color-base` | `#00202b` | Section surfaces, list container, stack cards |
+| `--color-shell` | `#00202b` | Section surfaces, list container, stack cards |
 | `--color-panel` | `#002b36` | Cards, terminal window, hover rows, status bar |
 | `--color-line` | `#073541` | Borders, dividers, section separators |
 | `--color-line2` | `#0e4a58` | Stronger borders: terminal frame, outlined buttons, placeholders |

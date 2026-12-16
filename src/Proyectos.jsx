@@ -134,7 +134,7 @@ export function Proyectos() {
         </a>
       </Reveal>
 
-      <Stagger className="overflow-hidden rounded-xl border border-line bg-base" step={0.04}>
+      <Stagger className="overflow-hidden rounded-xl border border-line bg-shell" step={0.04}>
         {proyectos.map((p) => {
           const featured = Boolean(p.featured);
           return (

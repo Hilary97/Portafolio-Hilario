@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sistema de diseño — Portafolio Hilario</title>
 <style>
-  :root{--void:#001419;--base:#00202b;--panel:#002b36;--line:#073541;--line2:#0e4a58;
+  :root{--void:#001419;--shell:#00202b;--panel:#002b36;--line:#073541;--line2:#0e4a58;
     --body:#9eacad;--muted:#586e75;--paper:#fdf6e3;
     --blue:#268bd2;--cyan:#2aa198;--green:#859900;--yellow:#b58900;
     --orange:#cb4b16;--red:#d8322f;--magenta:#d33682;--violet:#6c71c4;
@@ -18,7 +18,7 @@
   p{color:var(--body);margin:0}
   code{color:var(--cyan);font-family:var(--mono)}
   .row{display:flex;flex-wrap:wrap;gap:16px}
-  .sw{width:150px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--base)}
+  .sw{width:150px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--shell)}
   .sw div{height:80px}
   .sw span{display:block;padding:10px 12px;font:12px var(--mono);color:var(--body)}
   .sw b{display:block;color:var(--paper);font-weight:600}
@@ -27,7 +27,7 @@
   .btn-primary{background:var(--cyan);color:var(--void)}
   .btn-secondary{border:1px solid var(--line2);color:var(--paper)}
   .btn:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
-  .card{width:360px;border:1px solid var(--line);background:var(--base);border-radius:12px;overflow:hidden}
+  .card{width:360px;border:1px solid var(--line);background:var(--shell);border-radius:12px;overflow:hidden}
   .card .img{aspect-ratio:16/10;background:linear-gradient(135deg,var(--panel),var(--void))}
   .card .c{padding:20px}
   .badge{background:rgb(203 75 22 / .18);color:var(--orange);font:12px var(--mono);padding:4px 10px;border-radius:6px}
@@ -39,12 +39,12 @@
   .term .body{padding:14px 16px}
   .term .tabs{display:flex;gap:6px;padding:10px 12px 0}
   .term .tabs span{font-size:12px;border:1px solid var(--line2);border-radius:6px;padding:5px 11px;color:var(--body)}
-  .term .tabs span.on{border-color:var(--cyan);background:var(--base);color:var(--cyan)}
+  .term .tabs span.on{border-color:var(--cyan);background:var(--shell);color:var(--cyan)}
   .p{color:var(--green)}.k{color:var(--cyan)}.f{color:var(--blue)}.kw{color:var(--violet)}
   .status{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line2);background:var(--panel);
     padding:6px 14px;font:12px var(--mono);color:var(--body);border-radius:8px}
   .status b{background:var(--green);color:var(--void);padding:1px 8px;border-radius:4px}
-  .cert{width:240px;margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--base)}
+  .cert{width:240px;margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--shell)}
   .cert .ph{aspect-ratio:4/3;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted);font:11px var(--mono)}
   .cert figcaption{padding:10px 13px 12px;font:12px/1.45 var(--mono);display:grid;gap:2px}
   .cert figcaption b{font-weight:400;color:var(--paper)}
@@ -59,7 +59,7 @@
   <h2>colores</h2>
   <div class="row">
     <div class="sw"><div style="background:#001419"></div><span><b>void</b>#001419</span></div>
-    <div class="sw"><div style="background:#00202b"></div><span><b>base</b>#00202b</span></div>
+    <div class="sw"><div style="background:#00202b"></div><span><b>shell</b>#00202b</span></div>
     <div class="sw"><div style="background:#002b36"></div><span><b>panel</b>#002b36</span></div>
     <div class="sw"><div style="background:#073541"></div><span><b>line</b>#073541</span></div>
     <div class="sw"><div style="background:#0e4a58"></div><span><b>line2</b>#0e4a58</span></div>

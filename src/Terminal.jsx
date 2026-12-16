@@ -157,7 +157,7 @@ export function Terminal() {
               onKeyDown={(e) => onKeyDown(e, i)}
               className={`min-h-[34px] cursor-pointer rounded-md border px-3 font-mono text-[13px] transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow ${
                 sel
-                  ? "border-cyan bg-base text-cyan"
+                  ? "border-cyan bg-shell text-cyan"
                   : "border-line2 text-body hover:text-paper"
               }`}
             >

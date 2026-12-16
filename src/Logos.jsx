@@ -82,7 +82,7 @@ export function Logos() {
       <Stagger className="mt-10 grid gap-3.5 lg:grid-cols-2" step={0.1}>
         {grupos.map((g) => (
           <Item key={g.titulo}>
-            <div className="h-full rounded-xl border border-line bg-base p-5">
+            <div className="h-full rounded-xl border border-line bg-shell p-5">
               <h3 className="font-mono text-[13px] text-green">{g.titulo}</h3>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {g.items.map((t) => (

@@ -30,7 +30,7 @@ function Sobre() {
             </p>
           </Reveal>
           <Reveal delay={0.1}>
-            <p className="rounded-2xl border border-line bg-base p-6">
+            <p className="rounded-2xl border border-line bg-shell p-6">
               Llevé un negocio de solo pagos en efectivo presencial a vender
               online: integré{" "}
               <b className="font-semibold text-cyan">PayPal y Mercado Pago</b>{" "}
