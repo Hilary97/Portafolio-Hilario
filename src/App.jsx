@@ -5,6 +5,7 @@ import { Logos } from "./Logos.jsx";
 import { Proyectos } from "./Proyectos.jsx";
 import { Imagen } from "./Imgenes.jsx";
 import { Contacto } from "./Contacto.jsx";
+import { StatusBar } from "./StatusBar.jsx";
 import { Reveal, Eyebrow } from "./motion.jsx";
 
 function Sobre() {
@@ -85,9 +86,7 @@ function App() {
         <Imagen />
         <Contacto />
       </main>
-      <footer className="border-t border-edge/60 py-8 text-center font-mono text-xs text-dusk">
-        © 2026 Hilario Nava · construido con React, Tailwind y Motion
-      </footer>
+      <StatusBar />
     </>
   );
 }

@@ -1,0 +1,29 @@
+# Portafolio — rediseño Terminal Solaris
+
+Rediseño visual completo del portafolio con la paleta Solaris Osaka, implementando la dirección elegida `design/portafolio-solaris-osaka/01-terminal-solaris.html`.
+
+## Specs
+
+- **S1** — «Vamos a cambiar el diseno completamente del portafolio, vamos a agregar la paleta de colores del tema solaris-osaka muestrame disenos»
+- **S2** — «En esta parte ya no estarian las capturas de pantalla?? y mis certificaods en imagen??»
+- **S3** — «Podemos agregar mi imagen aqui MiFoto.png que esta en public?»
+- **S4** — «Quita este» (se refiere a la caption `MiFoto.png` bajo el retrato)
+- **S5** — «Me gusta haz commit y push en master»
+- **S6** — «Si arranca»
+
+## Tasks
+
+- T1 · S1 · route: inline · tokens Solaris Osaka en `src/index.css`, Background, Header y barra de estado
+- T2 · S1, S3, S4 · route: inline · Hero con retrato `MiFoto.png` sin caption y Terminal con pestañas
+- T3 · S2 · route: inline · Proyectos como listado `ls` con capturas y placeholders
+- T4 · S1, S2 · route: inline · Certificados con imágenes, stack, sobre-mí, contacto y footer
+- T5 · S1 · route: inline · re-sync de `design/system.md` y `design/system.html`
+
+## Log
+
+- L1: «Vamos a cambiar el diseno completamente del portafolio, vamos a agregar la paleta de colores del tema solaris-osaka muestrame disenos»
+- L2: Comentario `z661f9t5` — «En esta parte ya no estarian las capturas de pantalla?? y mis certificaods en imagen??» → se agregaron capturas y certificados al artboard `design/portafolio-solaris-osaka/01-terminal-solaris.html`.
+- L3: Comentario `gb44vydk` — «Podemos agregar mi imagen aqui MiFoto.png que esta en public?» → retrato enmarcado en el hero del artboard.
+- L4: Comentario `b633nluy` — «Quita este» → se eliminó la caption `MiFoto.png` del retrato.
+- L5: «Me gusta haz commit y push en master» → dirección `01-terminal-solaris.html` elegida; commit `0b5151e` en master.
+- L6: «Si arranca» → autorizada la implementación del rediseño en `src/`.

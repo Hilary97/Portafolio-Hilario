@@ -1,18 +1,36 @@
 @import "tailwindcss";
 
+/* Solaris Osaka palette — sourced from craftzdog/solarized-osaka.nvim */
 @theme {
-  --color-abyss: #0b0817;
-  --color-panel: #151029;
-  --color-edge: #2a2150;
-  --color-mist: #eeeafb;
-  --color-dusk: #a79fc9;
-  --color-lilac: #a78bfa;
-  --color-iris: #7c5cf6;
-  --color-ember: #ffb454;
+  --color-void: #001419;
+  --color-base: #00202b;
+  --color-panel: #002b36;
+  --color-line: #073541;
+  --color-line2: #0e4a58;
+  --color-body: #9eacad;
+  --color-muted: #586e75;
+  --color-paper: #fdf6e3;
+  --color-blue: #268bd2;
+  --color-cyan: #2aa198;
+  --color-green: #859900;
+  --color-yellow: #b58900;
+  --color-orange: #cb4b16;
+  --color-red: #d8322f;
+  --color-magenta: #d33682;
+  --color-violet: #6c71c4;
 
   --font-display: "Syne", ui-sans-serif, sans-serif;
   --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Legacy token names kept as aliases until every component migrates */
+  --color-abyss: #001419;
+  --color-edge: #073541;
+  --color-mist: #fdf6e3;
+  --color-dusk: #9eacad;
+  --color-lilac: #2aa198;
+  --color-iris: #268bd2;
+  --color-ember: #2aa198;
 }
 
 html {
@@ -22,30 +40,31 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background-color: var(--color-abyss);
-  color: var(--color-mist);
+  padding-bottom: 2.25rem;
+  background-color: var(--color-void);
+  color: var(--color-paper);
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
 
 ::selection {
-  background: var(--color-iris);
-  color: var(--color-mist);
+  background: var(--color-cyan);
+  color: var(--color-void);
 }
 
 /* Outlined display text (hero surname) */
 .text-outline {
   color: transparent;
-  -webkit-text-stroke: 2px var(--color-lilac);
+  -webkit-text-stroke: 2px var(--color-cyan);
 }
 
 /* Faint blueprint grid, faded toward the bottom */
 .bg-grid {
   background-image:
-    linear-gradient(to right, rgb(167 139 250 / 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(167 139 250 / 0.06) 1px, transparent 1px);
-  background-size: 64px 64px;
+    linear-gradient(to right, rgb(42 161 152 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(42 161 152 / 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
   mask-image: radial-gradient(
     ellipse 90% 65% at 50% 0%,
     black,
