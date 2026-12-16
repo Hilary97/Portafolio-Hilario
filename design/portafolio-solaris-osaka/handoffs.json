@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "chosen": "01-terminal-solaris.html",
+  "handoffs": {
+    "01-terminal-solaris.html": {
+      "status": "implemented",
+      "queued": false,
+      "sentAt": "2026-12-16T15:43:42.145Z",
+      "startedAt": null,
+      "implementedAt": "2026-12-16T15:44:07.071Z",
+      "note": "Terminal Solaris implementado en src/: paleta Solaris Osaka en el tema de Tailwind, hero con retrato, terminal con pestañas, proyectos como listado ls con capturas, certificados con imágenes y barra de estado tipo tmux.",
+      "previewUrl": "http://localhost:5174/"
+    }
+  }
+}
