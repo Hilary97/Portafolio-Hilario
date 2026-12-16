@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "comments": [
+    {
+      "id": "z661f9t5",
+      "file": "01-terminal-solaris.html",
+      "selector": "body > main",
+      "excerpt": "~/ hola, soy Hilario Nava Ingeniero de Software Full Stack potenciado con IA. Construyo apps web con React, TypeScript y Supabase, y apps nativas de iOS con Swift, SwiftUI y SwiftData, para resolver problemas de negocios online y de operación en el mostrador. disponible · remoto o presencial Contrát",
+      "comment": "En esta parte ya no estarian las capturas de pantalla?? y mis certificaods en imagen??",
+      "createdAt": "2026-12-16T15:29:29.992Z",
+      "status": "resolved",
+      "sentAt": "2026-12-16T15:29:30.007Z",
+      "resolvedAt": "2026-12-16T15:30:26.593Z",
+      "resolution": "Agregué capturas de pantalla en cada proyecto y una sección de certificados con las 9 imágenes, embebidas como data URI para que el artboard siga autocontenido."
+    },
+    {
+      "id": "gb44vydk",
+      "file": "01-terminal-solaris.html",
+      "selector": "body > main > section:nth-of-type(1)",
+      "excerpt": "~/ hola, soy Hilario Nava Ingeniero de Software Full Stack potenciado con IA. Construyo apps web con React, TypeScript y Supabase, y apps nativas de iOS con Swift, SwiftUI y SwiftData, para resolver problemas de negocios online y de operación en el mostrador. disponible · remoto o presencial Contrát",
+      "comment": "Podemos agregar mi imagen aqui MiFoto.png que esta en public?",
+      "createdAt": "2026-12-16T15:34:03.340Z",
+      "status": "resolved",
+      "sentAt": "2026-12-16T15:34:03.358Z",
+      "resolvedAt": "2026-12-16T15:34:28.163Z",
+      "resolution": "Agregué MiFoto.png como retrato enmarcado en el hero, junto al saludo y la línea de disponibilidad, embebido como data URI para mantener el artboard autocontenido."
+    },
+    {
+      "id": "b633nluy",
+      "file": "01-terminal-solaris.html",
+      "selector": "body > main > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > figure > figcaption",
+      "excerpt": "MiFoto.png",
+      "comment": "Quita este",
+      "createdAt": "2026-12-16T15:34:56.590Z",
+      "status": "resolved",
+      "sentAt": "2026-12-16T15:34:56.602Z",
+      "resolvedAt": "2026-12-16T15:35:09.263Z",
+      "resolution": "Eliminé la caption \"MiFoto.png\" del retrato y su regla CSS; la foto queda enmarcada sola."
+    }
+  ]
+}

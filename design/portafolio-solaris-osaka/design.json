@@ -1,0 +1,9 @@
+{
+  "title": "Portafolio — Solaris Osaka",
+  "brief": "Rediseño completo del portafolio de Hilario Nava con la paleta Solaris Osaka: fondo profundo #001419 / #002b36, papel #fdf6e3 y acentos azul #268bd2, cian #2aa198, verde #859900, amarillo #b58900, magenta #d33682 y rojo #d8322f",
+  "artboards": [
+    { "file": "01-terminal-solaris.html", "title": "Terminal Solaris", "tradeoff": "Identidad dev fuerte con pestañas interactivas en la terminal y proyectos como listado de archivos; puede leerse demasiado técnico para RR. HH. no técnico", "width": 1440, "height": 900 },
+    { "file": "02-papel-kioto.html", "title": "Papel Kioto", "tradeoff": "Editorial en papel crema con serif grande, sello rojo e índice fijo: muy memorable y legible; más scroll para llegar al contacto y menos 'dev' a primera vista", "width": 1440, "height": 900 },
+    { "file": "03-rail-solaris.html", "title": "Rail Solaris", "tradeoff": "Rail lateral con estado de disponibilidad y tarjetas con barras de color por proyecto: escaneo rápido y muestra la paleta completa; densidad mayor y menos dramatismo tipográfico", "width": 1440, "height": 900 }
+  ]
+}
