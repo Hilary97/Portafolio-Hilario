@@ -20,7 +20,7 @@ const comandos = [
     out: (
       <>
         <K>Hilario Nava</K> — Ingeniero en Sistemas Computacionales{"\n"}
-        rol: Full Stack · Desarrollo Web Moderno · Arquitectura{"\n"}
+        rol: Full Stack · Web Moderno · iOS Nativo (Swift){"\n"}
         flujo: Claude + ChatGPT con <K>Gentle AI</K>
         {"\n"}
         certificados: Full Stack · JavaScript · Inglés A2{"\n"}
@@ -35,6 +35,7 @@ const comandos = [
       <>
         <K>frontend </K> React, TypeScript, JavaScript, Next.js, Vite{"\n"}
         <K>backend </K> Node.js, Supabase, MySQL{"\n"}
+        <K>móvil </K> Swift, SwiftUI, SwiftData, watchOS{"\n"}
         <K>pagos </K> PayPal, Mercado Pago{"\n"}
         <K>entrega </K> Git/GitHub, Vercel, Neovim
       </>
@@ -54,7 +55,13 @@ const comandos = [
         <K>rural-net/</K>
         {"           "}plataforma web{"\n"}
         <K>geoweather/</K>
-        {"          "}app del clima
+        {"          "}app del clima{"\n"}
+        <K>chambaflow/</K>
+        {"          "}app iOS ★{"\n"}
+        <K>precision/</K>
+        {"           "}app iOS{"\n"}
+        <K>cambio/</K>
+        {"              "}app iOS · watchOS
       </>
     ),
   },

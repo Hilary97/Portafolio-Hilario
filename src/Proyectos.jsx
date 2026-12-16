@@ -42,6 +42,30 @@ const proyectos = [
     desc: "Proyecto final Full Stack.",
     url: "https://github.com/Hilary97/Proyecto_Bootcamp.git",
   },
+  {
+    size: "mid",
+    tag: "ios · swiftui",
+    titulo: "ChambaFlow — pipeline de clientes para eventos",
+    desc: "App iOS nativa para DJs y proveedores de eventos: embudo de leads, recordatorios locales y persistencia con SwiftData, con UI Liquid Glass de iOS 26.",
+    stack: ["SwiftUI", "SwiftData", "Swift 6", "iOS 26"],
+    url: "https://github.com/Hilary97/Chambaflow.git",
+  },
+  {
+    size: "mid",
+    tag: "ios · swiftui",
+    titulo: "Precisión — entrenador de tipeo",
+    desc: "App iPhone de mecanografía en español rioplatense: drills estrictos, modo arcade y test de tiempo, con perfil de errores por tecla y suite de tests del core.",
+    stack: ["SwiftUI", "Swift", "XCTest", "iOS"],
+    url: "https://github.com/Hilary97/precision.git",
+  },
+  {
+    size: "mid",
+    tag: "ios · watchos · swiftui",
+    titulo: "Cambio — calculadora de cambio",
+    desc: "Calculadora de cambio para el mostrador en pesos: total y efectivo recibido, desglose exacto de billetes y monedas, división de cuenta y teclas de operación. También corre en Apple Watch.",
+    stack: ["SwiftUI", "Swift", "watchOS", "Swift Testing"],
+    url: "https://github.com/Hilary97/cambio.git",
+  },
 ];
 
 const tamaños = {

@@ -51,8 +51,15 @@ function Sobre() {
                 Git/GitHub
               </b>
               . Desarrollo aplicaciones completas Frontend + Backend con UX/UI y
-              código limpio, potenciando mi flujo con Claude y ChatGPT,
-              coordinados mediante el harness de Gentle AI. Certificaciones en{" "}
+              código limpio, y apps nativas de iOS con{" "}
+              <b className="font-semibold text-mist">
+                Swift, SwiftUI y SwiftData
+              </b>
+              : un pipeline de clientes para proveedores de eventos, un
+              entrenador de mecanografía y una calculadora de cambio con
+              versión para Apple Watch, potenciando mi flujo con Claude y
+              ChatGPT, coordinados mediante el harness de Gentle AI.
+              Certificaciones en{" "}
               <b className="font-semibold text-mist">
                 Full Stack, JavaScript e inglés A2
               </b>{" "}

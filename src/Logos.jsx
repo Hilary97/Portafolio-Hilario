@@ -14,6 +14,9 @@ import logoSupabase from "/supabase.svg";
 import logoOpenAI from "/openai.svg";
 import logoTypeScript from "/typescript.svg";
 import logoGentleAI from "/gentle-ai.png";
+import logoSwift from "/swift.svg";
+import logoXcode from "/xcode.svg";
+import logoApple from "/apple.svg";
 import { Reveal, Stagger, Item, Eyebrow } from "./motion.jsx";
 
 const grupos = [
@@ -27,6 +30,18 @@ const grupos = [
       { src: viteLogo, name: "Vite" },
       { src: logoHTML, name: "HTML5" },
       { src: logoCSS, name: "CSS3" },
+      { src: logoSwift, name: "Swift" },
+      { src: logoSwift, name: "SwiftUI" },
+    ],
+  },
+  {
+    titulo: "móvil y nativo",
+    items: [
+      { src: logoSwift, name: "Swift" },
+      { src: logoSwift, name: "SwiftUI" },
+      { src: logoSwift, name: "SwiftData" },
+      { src: logoXcode, name: "Xcode" },
+      { src: logoApple, name: "iOS / watchOS" },
     ],
   },
   {
@@ -35,6 +50,7 @@ const grupos = [
       { src: logoNode, name: "Node.js" },
       { src: logoSupabase, name: "Supabase" },
       { src: logoMySQL, name: "MySQL" },
+      { src: logoSwift, name: "SwiftData" },
     ],
   },
   {
@@ -63,7 +79,7 @@ export function Logos() {
         </p>
       </Reveal>
 
-      <Stagger className="mt-10 grid gap-5 lg:grid-cols-3" step={0.1}>
+      <Stagger className="mt-10 grid gap-5 lg:grid-cols-2" step={0.1}>
         {grupos.map((g) => (
           <Item key={g.titulo}>
             <div className="h-full rounded-2xl border border-edge bg-panel/70 p-6">

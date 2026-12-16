@@ -38,8 +38,11 @@ export function Hero() {
             <b className="font-semibold text-mist">
               Ingeniero de Software Full Stack potenciado con IA.
             </b>{" "}
-            Construyo apps web con React, TypeScript y Supabase, e integro pagos
-            online para que los negocios vendan más.
+            Construyo apps web con React, TypeScript y Supabase, y apps
+            nativas de iOS con Swift, SwiftUI y SwiftData, para solucionar
+            problemas de negocios online y de operación en el mostrador,
+            aplicando arquitectura y delegando agentes de IA para más
+            productividad.
           </motion.p>
 
           <motion.div {...enter(0.3)} className="flex flex-wrap gap-3">
