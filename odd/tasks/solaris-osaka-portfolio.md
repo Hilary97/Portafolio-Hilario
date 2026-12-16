@@ -27,3 +27,5 @@ Rediseño visual completo del portafolio con la paleta Solaris Osaka, implementa
 - L4: Comentario `b633nluy` — «Quita este» → se eliminó la caption `MiFoto.png` del retrato.
 - L5: «Me gusta haz commit y push en master» → dirección `01-terminal-solaris.html` elegida; commit `0b5151e` en master.
 - L6: «Si arranca» → autorizada la implementación del rediseño en `src/`.
+- L7: Implementación de la dirección `01-terminal-solaris.html` en `src/` sobre la rama `feat/solaris-osaka-portfolio`. Commits de evidencia: `eead2c7` (T1 tokens y shell), `10d52b2` (T2 hero y terminal), `c0482f6` (T3 proyectos con capturas), `9f17cdb` (T4 certificados, stack, sobre-mí y contacto), T5 re-sync de `design/system.md` y `design/system.html`.
+- L8: Verificación: `npm run lint` sin errores, `npm run build` OK, `vite preview` responde 200 en `/`, `/MiFoto.png`, `/IMGLandingPage.png`, `/shots/pizzeria.jpg`, `/shots/cambio.jpg`.
