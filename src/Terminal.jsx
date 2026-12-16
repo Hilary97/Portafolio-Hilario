@@ -46,12 +46,14 @@ const comandos = [
     label: "ls proyectos/",
     out: (
       <>
-        <K>neo/</K>
-        {"                 "}pagos online ★{"\n"}
+        <K>pizzeria-pos/</K>
+        {"           "}ventas en efectivo ★{"\n"}
         <K>invitaciones-web/</K>
         {"    "}landing eventos{"\n"}
         <K>biblioteca-crud/</K>
         {"     "}CRUD completo{"\n"}
+        <K>neo/</K>
+        {"                 "}pagos online{"\n"}
         <K>rural-net/</K>
         {"           "}plataforma web{"\n"}
         <K>geoweather/</K>
