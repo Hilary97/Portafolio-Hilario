@@ -37,6 +37,16 @@ const proyectos = [
     url: "https://github.com/Hilary97/precision.git",
   },
   {
+    tag: "ios · swiftui",
+    titulo: "Notas — letras con modo evento",
+    img: "/shots/notas.jpg",
+    contain: true,
+    alt: "Captura de la app Notas en iPhone con la biblioteca de letras",
+    desc: "App iOS nativa para llevar las letras sin conexión: biblioteca local, búsqueda por prefijos y siglas, modo evento a pantalla completa con auto-scroll de velocidad ajustable que arranca en la primera línea y frena al final, editor con borradores e importación de HTML, Znote y tar.",
+    stack: ["SwiftUI", "Swift 6", "Swift Testing", "iOS"],
+    url: "https://github.com/Hilary97/notas-ios",
+  },
+  {
     tag: "web · pagos",
     titulo: "Neo — de solo efectivo a vender online",
     img: "/shots/neo.jpg",

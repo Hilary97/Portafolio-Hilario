@@ -48,7 +48,7 @@ const comandos = [
         <span className="text-violet">const</span> <F>calidad</F> = [
         <K>"Vitest"</K>, <K>"Swift Testing"</K>, <K>"Motion"</K>]
         {"\n"}
-        <C>// 10 proyectos publicados en github.com/Hilary97</C>
+        <C>// 11 proyectos publicados en github.com/Hilary97</C>
       </>
     ),
   },
@@ -73,6 +73,10 @@ const comandos = [
         <span className="text-body">drwxr-xr-x</span>{" "}
         <span className="text-yellow">ios</span> <F>Precisión</F>{" "}
         <C>entrenador de tipeo</C>
+        {"\n"}
+        <span className="text-body">drwxr-xr-x</span>{" "}
+        <span className="text-yellow">ios</span> <F>Notas</F>{" "}
+        <C>letras con modo evento</C>
         {"\n"}
         <span className="text-body">drwxr-xr-x</span>{" "}
         <span className="text-green">web</span> <F>Neo</F>{" "}
